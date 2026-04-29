@@ -1,0 +1,8 @@
+*.npz
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.pkl
+.venv/
+env/
